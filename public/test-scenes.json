@@ -1,0 +1,80 @@
+{
+  "scenes": [
+    {
+      "id": "S1",
+      "name": "S1 — Cú đánh thẳng",
+      "mode": "forward",
+      "cue": { "x": 1.27, "y": 0.9 },
+      "object": { "x": 1.27, "y": 0.4 },
+      "pocket": 1,
+      "expected": "Bi cái, bi mục tiêu và lỗ thẳng hàng. Góc cắt ≈ 0°. Với xoáy bằng (spin=0, lực≈0.6), bi cái dừng gần điểm va chạm (~10cm phía trước bi mục tiêu ban đầu)."
+    },
+    {
+      "id": "S2",
+      "name": "S2 — Cắt 30°",
+      "mode": "forward",
+      "cue": { "x": 1.5, "y": 0.9 },
+      "object": { "x": 0.7, "y": 0.7 },
+      "pocket": 0,
+      "expected": "Cắt vừa (~30°). Điểm ngắm lệch rõ so với đường thẳng tới lỗ; bi cái lướt vuông góc sau va chạm."
+    },
+    {
+      "id": "S3",
+      "name": "S3 — Cắt 60°",
+      "mode": "forward",
+      "cue": { "x": 0.30, "y": 0.14 },
+      "object": { "x": 1.0, "y": 0.3 },
+      "pocket": 1,
+      "expected": "Cắt khó (~65°). Huy hiệu độ tin cậy đỏ, vòng sai số lớn, bi cái văng sang ngang lệch hẳn khỏi đường ban đầu."
+    },
+    {
+      "id": "S4",
+      "name": "S4 — Bi mục tiêu sát băng xa",
+      "mode": "forward",
+      "cue": { "x": 0.5, "y": 0.6 },
+      "object": { "x": 1.27, "y": 1.24 },
+      "pocket": 1,
+      "expected": "Bi mục tiêu nằm trong một đường kính bi so với băng xa hướng tới lỗ. Bi ảo rơi ra ngoài vùng chơi — hiện cảnh báo 'bi ảo ngoài bàn, thử đánh băng'."
+    },
+    {
+      "id": "S5",
+      "name": "S5 — Cần đánh băng",
+      "mode": "forward",
+      "cue": { "x": 0.5, "y": 0.5 },
+      "object": { "x": 1.0, "y": 1.20 },
+      "pocket": 1,
+      "useBank": true,
+      "expected": "Bi ảo trực tiếp rơi ngoài băng dưới → không hợp lệ. Bật chế độ đánh băng: tìm được đường băng 1 chạm (băng dưới), vẽ lỗ ảo, bi cái hoàn thành cú đánh qua phản xạ băng."
+    },
+    {
+      "id": "S6",
+      "name": "S6 — Cú lùi có góc",
+      "mode": "inverse",
+      "cue": { "x": 0.5, "y": 0.95 },
+      "object": { "x": 1.5, "y": 0.7 },
+      "pocket": 2,
+      "target": { "x": 0.21, "y": 1.02 },
+      "expected": "Góc cắt ≈20°. Điểm đích E cách điểm xuất phát bi cái ~30cm về phía sau (ngược chiều di chuyển). Bộ giải ngược trả về spinTop < 0 (lùi); bi cái lùi và lệch ngang sau va chạm."
+    },
+    {
+      "id": "S7",
+      "name": "S7 — Cú lên có góc",
+      "mode": "inverse",
+      "cue": { "x": 0.5, "y": 0.95 },
+      "object": { "x": 1.5, "y": 0.7 },
+      "pocket": 2,
+      "target": { "x": 1.94, "y": 0.62 },
+      "expected": "Góc cắt ≈20°, cùng hình học với S6. Điểm đích E cách điểm va chạm ~50cm theo chiều di chuyển ban đầu của bi cái. Bộ giải ngược trả về spinTop > 0 (lên); bi cái đi tiếp + lệch ngang."
+    },
+    {
+      "id": "S8",
+      "name": "S8 — Điểm đích không tới được",
+      "mode": "inverse",
+      "cue": { "x": 0.5, "y": 0.95 },
+      "object": { "x": 1.5, "y": 0.7 },
+      "pocket": 2,
+      "target": { "x": 3.0, "y": 0.5 },
+      "expected": "Điểm đích nằm hoàn toàn ngoài mặt bàn (x > chiều rộng bàn). Bộ giải ngược báo không tới được, vẽ mũi tên chỉ vào điểm gần nhất có thể tới, hiển thị thông báo 'điểm đích nằm ngoài vùng đến được'."
+    }
+  ]
+}
